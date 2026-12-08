@@ -1,4 +1,4 @@
-# Bayes classifier and decision tree models
+# Bayes classifier and decision tree
 This project is part of the final exam of the course of Intelligent Systems that I attended during my MSc in Mathematics at the University of Insubria, Italy.
 
 The objective of the project was to train, test and compare two classification models.
