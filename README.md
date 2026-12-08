@@ -8,3 +8,5 @@ The objective of the project was to train, test and compare two classification m
 - Then, to evaluate the models I applied a 12-fold cross validation measuring their performance with respect to Precision, Recall and Cohen's kappa coefficient. 
 
 According to the selected performance metrics the decision tree performs much better than the Naive Bayes classifier
+
+<img width="656" height="572" alt="class_tree_2" src="https://github.com/user-attachments/assets/dccddef9-d334-4f11-98e4-69b900ec3fb2" />
