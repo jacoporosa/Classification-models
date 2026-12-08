@@ -11,6 +11,4 @@ According to the selected performance metrics the decision tree performs much be
 
 <p align="center">
   <img src="https://github.com/user-attachments/assets/dccddef9-d334-4f11-98e4-69b900ec3fb2" alt="Decision tree classification diagram" width="520" height="453" />
-  <br />
-  <em>Decision tree model visualization</em>
 </p>
